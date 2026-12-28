@@ -59,7 +59,7 @@ Depending on the portal experience, the resource may also be created in the Azur
 
 ### Deploy a model
 
-1. In the project, open the **model catalog** and select a model that supports the desired structured-output capabilities in your region.
+1. In the project, open the **model catalog** and select a model that supports the desired structured-output capabilities in your region. Consider **GPT-5 mini** for JSON-schema structured outputs. A [regional availability snapshot](https://github.com/JinLee794/foundry-model-availability-notifications/blob/3feda4be69dbcd0b7f554099c95bf59a0f45ea74/docs/models/gpt-5-mini.md) from October 2026 lists Canada East for Global and provisioned deployments and a retirement date of February 9, 2027. Verify current availability, quota, and lifecycle in Foundry. Global deployments may process data outside Canada; check the deployment type's data residency terms.
 2. Select **Deploy** and choose an available deployment type and quota.
 3. Assign a deployment name, such as `address-parser`, and complete the deployment.
 4. Open the deployment or its playground. Send a synthetic test query, for example:
